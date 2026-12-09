@@ -317,7 +317,10 @@ a {
   border-bottom: 1px solid var(--line);
   justify-content: space-between;
   align-items: center;
-  height: 78px;
+  min-height: 78px;
+  padding: 1rem 0;
+  gap: 1rem;
+  flex-wrap: wrap;
   display: flex;
 }
 .name {
@@ -329,6 +332,7 @@ a {
 .header nav {
   gap: 1.5rem;
   display: flex;
+  flex-wrap: wrap;
 }
 .header nav a {
   color: var(--muted);
@@ -418,6 +422,50 @@ h1 {
   color: var(--muted);
   margin-top: 1rem;
   font-size: 0.9rem;
+}
+.publicationLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  padding-top: 0.75rem;
+  font-size: 0.88rem;
+  color: var(--accent);
+}
+.researchInterests p,
+.news p {
+  margin: 0;
+}
+.researchInterests ul {
+  list-style: disc;
+  padding-left: 1.1rem;
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.researchInterests li + li {
+  margin-top: 0.3rem;
+}
+.news {
+  padding: 1.5rem 0;
+}
+.news p {
+  font-size: 0.9rem;
+}
+.news time {
+  color: var(--muted);
+}
+.news a,
+.introSecondary a {
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+}
+a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 .entryMeta {
   color: var(--muted);
@@ -594,7 +642,7 @@ footer a {
 }
 @media (width<=680px) {
   .header nav {
-    display: none;
+    gap: 0.5rem 0.6rem;
   }
   .intro {
     padding: 3rem 0 2.5rem;
@@ -614,7 +662,11 @@ footer a {
     gap: 0.4rem;
   }
   .entryHeading {
+    grid-template-columns: 1fr;
     gap: 0.5rem;
+  }
+  .entryMeta {
+    text-align: left;
   }
   .skills div {
     grid-template-columns: 1fr;
@@ -633,6 +685,11 @@ footer a {
   footer {
     flex-direction: column;
     gap: 0.4rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 

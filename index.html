@@ -6,16 +6,21 @@
     <title>Dayeon Yoo — Quantum Error Correction</title>
     <meta
       name="description"
-      content="Dayeon Yoo is a master’s student at the University of New Mexico researching quantum LDPC code optimization with adversarial games and graph-search methods."
+      content="Dayeon Yoo is a master's student in Computer Engineering at UNM researching quantum error correction, qLDPC code design and optimization, and fault-tolerant quantum computing."
     />
+    <meta name="author" content="Dayeon Yoo" />
+    <link rel="canonical" href="https://manyyeon.github.io/" />
     <meta name="theme-color" content="#ffffff" />
     <meta property="og:title" content="Dayeon Yoo — Quantum Error Correction" />
     <meta
       property="og:description"
-      content="Research in quantum LDPC code optimization, adversarial games, and graph-search methods."
+      content="Quantum error correction, qLDPC code design and optimization, and scalable, resource-efficient fault-tolerant quantum computing."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://manyyeon.github.io/" />
+    <meta property="og:image" content="https://manyyeon.github.io/IMG_5404.png" />
+    <meta property="og:image:alt" content="Dayeon Yoo" />
+    <meta name="twitter:card" content="summary" />
     <link rel="icon" href="/favicon.svg" />
     <link rel="stylesheet" href="/assets/main.css" />
   </head>
@@ -24,8 +29,12 @@
       <header class="header">
         <a class="name" href="#top">Dayeon Yoo</a>
         <nav aria-label="Primary navigation">
-          <a href="#research">Research</a><a href="#experience">Experience</a
-          ><a href="#education">Education</a>
+          <a href="#publications">Publications</a>
+          <a href="#interests">Interests</a>
+          <a href="#news">News</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="/CV_DayeonYoo.pdf?v=20261208" target="_blank" rel="noreferrer">CV</a>
         </nav>
       </header>
       <section class="intro" id="top">
@@ -49,10 +58,14 @@
               at the
               <a href="https://cquic.unm.edu/" target="_blank" rel="noreferrer"
                 >Center for Quantum Information and Control</a
-              >. My research area is Quantum Error Correction. My current
-              research is about quantum low-density parity-check (qLDPC) code
-              optimization. Before I started QEC research, I worked as a data
-              scientist and a software engineer.
+              >.
+            </p>
+            <p class="introSecondary">
+              My research focuses on quantum error correction (QEC), particularly
+              qLDPC code design and optimization. My broader interests include the
+              design of scalable and resource-efficient architectures for
+              fault-tolerant quantum computers, efficient decoding algorithms,
+              and fault-tolerant logical operations and protocols.
             </p>
           </div>
           <img
@@ -65,7 +78,7 @@
         </div>
 
         <div class="contactLinks">
-          <a href="/CV_DayeonYoo.pdf?v=20261105" target="_blank" rel="noreferrer"
+          <a href="/CV_DayeonYoo.pdf?v=20261208" target="_blank" rel="noreferrer"
             >CV (PDF)</a
           >
           <a href="mailto:udayeon@unm.edu">udayeon@unm.edu</a
@@ -83,25 +96,28 @@
         </div>
       </section>
       <section class="contentSection" id="research">
-        <h2>Research</h2>
+        <h2 id="publications">Publications &amp; preprints</h2>
         <div class="entries">
           <article class="entry">
             <div class="entryHeading">
               <h3>
-                Accelerating Quantum LDPC Code Optimization Through Adversarial
-                Games
+                Quantum LDPC Code Optimization Through Adversarial Games
               </h3>
-              <div class="entryMeta">Manuscript in preparation</div>
+              <div class="entryMeta"><time datetime="2026-12">December 2026</time></div>
             </div>
             <div class="entryDetails">
-              <p>Dayeon Yoo and Milad Marvian</p>
+              <p><strong>Dayeon Yoo</strong>, Milad Marvian</p>
               <p class="description">
-                We designed an adversarial-game framework in which a code
-                optimizer updates quantum LDPC codes against an environment that
-                identifies minimum-weight undetectable errors. The framework
-                optimizes hypergraph-product and bivariate bicycle codes.
+                We introduce an adversarial game framework for quantum LDPC code
+                optimization, using information about low-weight undetectable
+                errors to guide code modifications. We apply this framework to
+                hypergraph product (HGP) and bivariate bicycle (BB) codes,
+                improving code distance, logical error rates, and optimization
+                efficiency.
               </p>
-              <p>
+              <p class="publicationLinks">
+                <a href="https://arxiv.org/abs/2612.12458" target="_blank" rel="noreferrer">arXiv:2612.12458</a>
+                <a href="https://arxiv.org/pdf/2612.12458" target="_blank" rel="noreferrer">PDF</a>
                 <a
                   href="/posters/SQuInT2026_poster.pdf"
                   target="_blank"
@@ -112,6 +128,26 @@
             </div>
           </article>
         </div>
+      </section>
+      <section class="contentSection" id="interests">
+        <h2>Research interests</h2>
+        <div class="researchInterests">
+          <p>Quantum error correction and qLDPC codes</p>
+          <ul>
+            <li>Architectures for fault-tolerant quantum computers</li>
+            <li>Quantum code design and optimization</li>
+            <li>Efficient decoding algorithms</li>
+            <li>Fault-tolerant logical operations and protocols</li>
+          </ul>
+        </div>
+      </section>
+      <section class="contentSection news" id="news">
+        <h2>News</h2>
+        <p>
+          <time datetime="2026-12">December 2026</time> — Our paper,
+          <a href="https://arxiv.org/abs/2612.12458" target="_blank" rel="noreferrer">Quantum LDPC Code Optimization Through Adversarial Games</a>,
+          is now available on arXiv.
+        </p>
       </section>
       <section class="contentSection" id="experience">
         <h2>Research experience</h2>
@@ -128,25 +164,32 @@
               </p>
               <ul>
                 <li>
-                  Developed an adversarial-game framework for qLDPC code
-                  optimization with Prof. Milad Marvian.
+                  Developed an adversarial game framework for qLDPC code
+                  optimization, using minimum-weight undetectable errors to
+                  guide code updates and a truncated weight enumerator to
+                  evaluate candidates without repeated Monte Carlo simulations
+                  of logical error rates.
                 </li>
                 <li>
-                  Improved hypergraph-product codes from [[1600, 64, 6]] to
-                  [[1600, 64, 12]] and from [[2500, 100, 10]] to
-                  [[2500, 100, 14]] in under a minute each.
+                  Exploited classical parent-code properties and logical-operator
+                  translation symmetry to develop efficient Tanner graph and
+                  polynomial optimization methods for HGP and BB codes,
+                  respectively.
                 </li>
                 <li>
-                  Achieved distance 9 for [[625, 25]] in 3.7 seconds. A
-                  logical-error-rate-guided random-walk baseline reached
-                  distance 8 after 49 hours.
+                  Increased the distance of [[1600, 64, 6]] and [[2500, 100, 10]]
+                  HGP codes to 12 and 14 in 34 and 59 seconds, respectively.
+                  Increased the distance of a [[625, 25, 6]] code to 9 in 3.7
+                  seconds, compared with previously reported random walk and
+                  simulated annealing searches reaching distance 8 after 40–49 hours.
                 </li>
                 <li>
-                  Searched bivariate bicycle codes with weight-6 and weight-8
-                  stabilizer checks up to block lengths 800 and 300,
-                  respectively. Identified weight-6 code [[112, 12, 8]],
-                  weight-8 code [[84, 18, 7]], and a weight-6 candidate
-                  [[340, 16, ≤18]] with a distance upper bound of 18.
+                  Explored BB codes with stabilizer weights of 6 and 8 and block
+                  lengths of up to 800 and 300 qubits, respectively. Increased
+                  the observed distance in 61.8% of 414 initial weight-6
+                  optimization trajectories and achieved logical error rate
+                  reductions of up to three orders of magnitude under
+                  independent bit-flip noise.
                 </li>
               </ul>
             </div>
@@ -248,7 +291,7 @@
           </article>
         </div>
       </section>
-      <section class="contentSection">
+      <section class="contentSection" id="presentations">
         <h2>Presentations and posters</h2>
         <div class="simpleList">
           <article>
@@ -258,7 +301,7 @@
                   href="/posters/SQuInT2026_poster.pdf"
                   target="_blank"
                   rel="noreferrer"
-                  >Accelerating Quantum LDPC Code Optimization Through
+                  >Quantum LDPC Code Optimization Through
                   Adversarial Games</a
                 >
               </h3>
@@ -299,7 +342,7 @@
           </article>
         </div>
       </section>
-      <section class="contentSection">
+      <section class="contentSection" id="work">
         <h2>Work experience</h2>
         <div class="entries">
           <article class="entry">
@@ -333,21 +376,22 @@
               <p class="place">Divers</p>
               <ul>
                 <li>
-                  Led full-stack development of a cross-platform mobile app
-                  using React Native, Next.js, NestJS, PostgreSQL, and AWS,
-                  scaling the platform to 15K+ users.
+                  Led end-to-end development of a community and career platform
+                  for nurses, building the product from scratch and scaling it
+                  to over 15,000 users.
                 </li>
                 <li>
-                  Diagnosed production crashes and API/network failures using telemetry,
-                  optimized runtime and memory performance, and validated
-                  releases through automated, unit, and integration testing.
+                  Managed the entire software development lifecycle, from
+                  product planning and system architecture to full-stack
+                  development, testing, and deployment. Continuously improved
+                  features, performance, and reliability based on user needs.
                 </li>
               </ul>
             </div>
           </article>
         </div>
       </section>
-      <section class="contentSection">
+      <section class="contentSection" id="projects">
         <h2>Selected projects</h2>
         <div class="simpleList">
           <article>
@@ -414,7 +458,7 @@
           </article>
         </div>
       </section>
-      <section class="contentSection">
+      <section class="contentSection" id="honors">
         <h2>Honors, awards &amp; fellowships</h2>
         <div class="simpleList">
           <article>
@@ -462,7 +506,7 @@
           </article>
         </div>
       </section>
-      <section class="contentSection">
+      <section class="contentSection" id="activities">
         <h2>Leadership &amp; activities</h2>
         <div class="simpleList">
           <article>
@@ -502,7 +546,7 @@
           </article>
         </div>
       </section>
-      <section class="contentSection">
+      <section class="contentSection" id="skills">
         <h2>Technical skills</h2>
         <dl class="skills">
           <div>
